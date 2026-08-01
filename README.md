@@ -12,7 +12,7 @@
 
 | C++ | C# | Java | JavaScript |
 |:-:|:-:|:-:|:-:|
-| ![20%](assets/cpp.svg) | ![40%](assets/csharp.svg) | ![65%](assets/java.svg) | ![30%](assets/javascript.svg) |
+| ![20%](cpp.svg) | ![40%](csharp.svg) | ![65%](java.svg) | ![30%](javascript.svg) |
 
 ## Любимые инструменты
 
